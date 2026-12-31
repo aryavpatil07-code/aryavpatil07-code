@@ -1,0 +1,62 @@
+{
+  "username": "aryavpatil07-code",
+  "headerName": "ARYAN",
+  "prompt": "aryan@github",
+  "role": "AI enthusiast",
+  "location": "",
+  "about": [
+    { "message": "mapping 2,619 quant and trading firms, A to Z", "date": "Dec 2026" },
+    { "message": "rebuilding AGROVA after a full audit", "date": "Dec 2026" },
+    { "message": "shipped SmartApply, which catches mismatched ID documents", "date": "Oct 2026" },
+    { "message": "joined GitHub", "date": "Jan 2026" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "Flask", "icon": "flask" },
+    { "name": "Postgres", "icon": "postgresql" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "scikit-learn", "icon": "scikitlearn" },
+    { "name": "pandas", "icon": "pandas" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "OpenCV", "icon": "opencv" },
+    { "name": "Capacitor", "icon": "capacitor" },
+    { "name": "Android", "icon": "android" },
+    { "name": "Actions", "icon": "githubactions" }
+  ],
+  "projects": [
+    {
+      "name": "AGROVA",
+      "url": "https://github.com/aryavpatil07-code/AGROVA",
+      "description": "Mandi prices, price forecasts and storage options for Indian farmers and traders.",
+      "language": "JavaScript",
+      "tags": ["react", "capacitor", "ml"]
+    },
+    {
+      "name": "SmartApply",
+      "url": "https://github.com/aryavpatil07-code/SmartApply",
+      "description": "Reads your ID documents and flags details that don't match before you apply.",
+      "language": "Python",
+      "tags": ["flask", "ocr", "react"]
+    },
+    {
+      "name": "Quant-Firms-Directory",
+      "url": "https://github.com/aryavpatil07-code/Quant-Firms-Directory",
+      "description": "2,619 quant, HFT, trading and hedge fund firms, with links to careers pages.",
+      "language": "Python",
+      "tags": ["quant", "dataset", "careers"]
+    },
+    {
+      "name": "ls ~/all-repos",
+      "url": "https://github.com/aryavpatil07-code?tab=repositories",
+      "description": "Everything else that's public, newest first.",
+      "language": "",
+      "tags": ["browse"]
+    }
+  ],
+  "links": []
+}
